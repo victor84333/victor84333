@@ -1,16 +1,37 @@
-## Hi there 👋
+<h1 align="center">Olá, eu sou o Victor Hugo 👋</h1>
 
-<!--
-**victor84333/victor84333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Estudante de Análise e Desenvolvimento de Sistemas na UNICAMP · Limeira, SP
+</p>
 
-Here are some ideas to get you started:
+## 💻 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Gosto de desenvolver sistemas que organizam informações e automatizam tarefas.
+Meu foco hoje é **Java, SQL e Python**.
+
+## 🛠️ Tecnologias
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## 🚀 Projetos em destaque
+
+### 🚗 Sistema de Locadora de Veículos
+Aplicação desktop com cadastro, consulta, edição e exclusão integrados ao banco de dados.
+Código organizado em camadas (Model, DAO e View).
+`Java` `Swing` `JDBC` `SQL`
+
+### 🪙 FT-Coin
+Simulação de um sistema financeiro com carteiras virtuais e processamento de dados.
+Código modular com orientação a objetos e estruturas de dados.
+`C++`
+
+## 📫 Contato
+
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vh.silv4@gmail.com)
