@@ -38,4 +38,4 @@ Permite processar os dados das carteiras em um código modular, com orientação
 
 ## 📫 Contato
 
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vh.silv4@gmail.com)
+email: vh.silv4@gmail.com
