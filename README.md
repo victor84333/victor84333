@@ -22,15 +22,19 @@ Meu foco hoje é **Java, SQL e Python**.
 
 ## 🚀 Projetos em destaque
 
+### 🎙️ Agente de IA para Voz para Barbearia
+Agente de IA que consulta horários, agenda e cancela atendimentos por voz, integrado a uma API em Python e banco de dados SQLite.
+Regras de agendamento separadas da API e cobertas por testes automatizados.
+
 ### 🚗 Sistema de Locadora de Veículos
 Aplicação desktop com cadastro, consulta, edição e exclusão integrados ao banco de dados.
 Código organizado em camadas (Model, DAO e View).
 `Java` `Swing` `JDBC` `SQL`
 
-### 🪙 FT-Coin
-Simulação de um sistema financeiro com carteiras virtuais e processamento de dados.
-Código modular com orientação a objetos e estruturas de dados.
-`C++`
+### 💰 FT Coin – Carteira Virtual
+Simulação de um sistema financeiro para gerenciamento de carteiras virtuais, com cotações obtidas por meio de uma API oráculo.
+Permite processar os dados das carteiras em um código modular, com orientação a objetos e estruturas de dados.
+`Java`
 
 ## 📫 Contato
 
